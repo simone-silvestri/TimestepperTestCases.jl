@@ -123,11 +123,15 @@ The theory tests check modal identities, filter moments, stage updates, amplific
 If you use this repository, please cite the accompanying manuscript and the software release, and the data record when you use the archived simulation output:
 
 ```bibtex
-@unpublished{silvestri2026conservative,
-  title  = {A conservative {Runge--Kutta} framework for nonlinear free-surface ocean models},
-  author = {Silvestri, Simone and Campin, Jean-Michel and Wagner, Gregory and Constantinou, Navid C. and Bishnu, Siddhartha and Lee, Xin Kai and Ferrari, Raffaele},
-  year   = {2026},
-  note   = {Manuscript}
+@misc{silvestri2026conservative,
+  title         = {A conservative {Runge--Kutta} framework for nonlinear free-surface ocean models},
+  author        = {Silvestri, Simone and Campin, Jean-Michel and Wagner, Gregory L. and Constantinou, Navid C. and Bishnu, Siddhartha and Lee, Xin Kai and Ferrari, Raffaele},
+  year          = {2026},
+  eprint        = {2611.35266},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2611.35266},
+  url           = {https://arxiv.org/abs/2611.35266},
+  note          = {Submitted to J. Adv. Model. Earth Sy.}
 }
 
 @software{silvestri2026software,
